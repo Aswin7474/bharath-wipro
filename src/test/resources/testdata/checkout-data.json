@@ -1,0 +1,9 @@
+{
+  "defaultCustomer": {
+    "firstName": "Aarav",
+    "lastName": "Sharma",
+    "postalCode": "560001"
+  },
+  "expectedConfirmationHeader": "Thank you for your order!",
+  "expectedConfirmationText": "Your order has been dispatched, and will arrive just as fast as the pony can get there!"
+}

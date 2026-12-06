@@ -1,0 +1,28 @@
+{
+  "createBooking": {
+    "firstname": "Priya",
+    "lastname": "Nair",
+    "totalprice": 245,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-05-10",
+      "checkout": "2026-05-15"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "updateBooking": {
+    "firstname": "Priya",
+    "lastname": "Menon",
+    "totalprice": 350,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-06-01",
+      "checkout": "2026-06-07"
+    },
+    "additionalneeds": "Late Checkout"
+  },
+  "partialUpdate": {
+    "firstname": "Rohan",
+    "additionalneeds": "Airport Pickup"
+  }
+}

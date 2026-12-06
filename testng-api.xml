@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RestAssured API TestNG Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.hybrid.automation.hooks.ExtentTestNGListener"/>
+    </listeners>
+    <test name="Restful-Booker API Tests">
+        <classes>
+            <class name="com.hybrid.automation.tests.BookingApiTest"/>
+        </classes>
+    </test>
+</suite>
