@@ -7,11 +7,6 @@ pom.xml.next
 release.properties
 dependency-reduced-pom.xml
 
-# Generated test reports, screenshots, and logs
-reports/
-logs/
-test-output/
-*.log
 
 # IDE & OS metadata
 .idea/

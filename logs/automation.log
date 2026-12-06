@@ -1,0 +1,212 @@
+2026-12-06 16:07:37.687 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_160737.html
+2026-12-06 16:07:37.979 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Generate authentication token with valid credentials | Tags: [@api, @booking, @smoke]
+2026-12-06 16:07:41.274 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Generate authentication token with valid credentials
+2026-12-06 16:07:41.294 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Reject authentication token request with invalid credentials | Tags: [@api, @booking, @regression]
+2026-12-06 16:07:41.951 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Reject authentication token request with invalid credentials
+2026-12-06 16:07:41.964 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Retrieve all booking IDs | Tags: [@api, @booking, @smoke]
+2026-12-06 16:07:43.706 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Retrieve all booking IDs
+2026-12-06 16:07:43.719 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Create a new booking and verify it by ID | Tags: [@api, @booking, @smoke]
+2026-12-06 16:07:44.417 [main] ERROR com.hybrid.automation.hooks.Hooks - Scenario FAILED: Create a new booking and verify it by ID
+2026-12-06 16:07:44.430 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Requesting a non-existent booking ID returns 404 | Tags: [@api, @booking, @regression]
+2026-12-06 16:07:45.086 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Requesting a non-existent booking ID returns 404
+2026-12-06 16:07:45.096 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Update an existing booking completely via PUT | Tags: [@api, @booking, @regression]
+2026-12-06 16:07:45.747 [main] ERROR com.hybrid.automation.hooks.Hooks - Scenario FAILED: Update an existing booking completely via PUT
+2026-12-06 16:07:45.758 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Partially update an existing booking via PATCH | Tags: [@api, @booking, @regression]
+2026-12-06 16:07:46.407 [main] ERROR com.hybrid.automation.hooks.Hooks - Scenario FAILED: Partially update an existing booking via PATCH
+2026-12-06 16:07:46.417 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Delete an existing booking and verify it is no longer retrievable | Tags: [@api, @booking, @regression]
+2026-12-06 16:07:47.063 [main] ERROR com.hybrid.automation.hooks.Hooks - Scenario FAILED: Delete an existing booking and verify it is no longer retrievable
+2026-12-06 16:07:47.073 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Reject booking update and deletion without authentication token | Tags: [@api, @booking, @regression]
+2026-12-06 16:07:47.723 [main] ERROR com.hybrid.automation.hooks.Hooks - Scenario FAILED: Reject booking update and deletion without authentication token
+2026-12-06 16:07:48.190 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_160737.html
+2026-12-06 16:10:23.973 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161023.html
+2026-12-06 16:10:24.303 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Generate authentication token with valid credentials | Tags: [@api, @booking, @smoke]
+2026-12-06 16:10:27.492 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Generate authentication token with valid credentials
+2026-12-06 16:10:27.512 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Reject authentication token request with invalid credentials | Tags: [@api, @booking, @regression]
+2026-12-06 16:10:28.166 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Reject authentication token request with invalid credentials
+2026-12-06 16:10:28.180 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Retrieve all booking IDs | Tags: [@api, @booking, @smoke]
+2026-12-06 16:10:30.116 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Retrieve all booking IDs
+2026-12-06 16:10:30.127 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Create a new booking and verify it by ID | Tags: [@api, @booking, @smoke]
+2026-12-06 16:10:32.750 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Create a new booking and verify it by ID
+2026-12-06 16:10:32.760 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Requesting a non-existent booking ID returns 404 | Tags: [@api, @booking, @regression]
+2026-12-06 16:10:33.402 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Requesting a non-existent booking ID returns 404
+2026-12-06 16:10:33.410 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Update an existing booking completely via PUT | Tags: [@api, @booking, @regression]
+2026-12-06 16:10:35.975 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Update an existing booking completely via PUT
+2026-12-06 16:10:35.984 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Partially update an existing booking via PATCH | Tags: [@api, @booking, @regression]
+2026-12-06 16:10:38.565 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Partially update an existing booking via PATCH
+2026-12-06 16:10:38.573 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Delete an existing booking and verify it is no longer retrievable | Tags: [@api, @booking, @regression]
+2026-12-06 16:10:41.138 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Delete an existing booking and verify it is no longer retrievable
+2026-12-06 16:10:41.145 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Reject booking update and deletion without authentication token | Tags: [@api, @booking, @regression]
+2026-12-06 16:10:44.338 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Reject booking update and deletion without authentication token
+2026-12-06 16:10:44.761 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161023.html
+2026-12-06 16:11:48.298 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161148.html
+2026-12-06 16:11:48.593 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Add a product to the cart and verify it on the Cart page | Tags: [@ui, @cart, @smoke]
+2026-12-06 16:11:48.611 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:11:58.131 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:11:58.133 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Add a product to the cart and verify it on the Cart page
+2026-12-06 16:11:58.151 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Remove a product from the Cart page | Tags: [@ui, @cart, @regression]
+2026-12-06 16:11:58.152 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:00.848 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:00.849 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Remove a product from the Cart page
+2026-12-06 16:12:00.862 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Continue shopping from the Cart page returns to Products | Tags: [@ui, @cart, @regression]
+2026-12-06 16:12:00.863 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:03.404 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:03.405 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Continue shopping from the Cart page returns to Products
+2026-12-06 16:12:03.416 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Complete checkout workflow and verify order confirmation | Tags: [@ui, @checkout, @smoke]
+2026-12-06 16:12:03.416 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:06.926 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:06.927 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Complete checkout workflow and verify order confirmation
+2026-12-06 16:12:06.937 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Validation errors when checkout customer information is incomplete | Tags: [@ui, @checkout, @regression]
+2026-12-06 16:12:06.942 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:10.066 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:10.067 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Validation errors when checkout customer information is incomplete
+2026-12-06 16:12:10.078 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Validation errors when checkout customer information is incomplete | Tags: [@ui, @checkout, @regression]
+2026-12-06 16:12:10.078 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:13.100 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:13.101 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Validation errors when checkout customer information is incomplete
+2026-12-06 16:12:13.109 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Validation errors when checkout customer information is incomplete | Tags: [@ui, @checkout, @regression]
+2026-12-06 16:12:13.110 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:16.185 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:16.186 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Validation errors when checkout customer information is incomplete
+2026-12-06 16:12:16.193 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Successful login with valid standard user credentials | Tags: [@ui, @login, @smoke]
+2026-12-06 16:12:16.194 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:18.403 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:18.404 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Successful login with valid standard user credentials
+2026-12-06 16:12:18.412 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:12:18.412 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:20.492 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:20.493 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:12:20.500 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:12:20.500 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:22.561 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:22.562 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:12:22.569 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:12:22.570 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:24.637 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:24.638 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:12:24.647 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:12:24.649 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:26.673 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:26.674 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:12:26.679 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Verify product catalog displays all available items | Tags: [@ui, @product, @smoke]
+2026-12-06 16:12:26.680 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:28.982 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:28.983 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Verify product catalog displays all available items
+2026-12-06 16:12:28.989 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Sort products by price from low to high | Tags: [@ui, @product, @regression]
+2026-12-06 16:12:28.989 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:31.308 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:31.309 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Sort products by price from low to high
+2026-12-06 16:12:31.315 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Add and remove a product directly from the Products page | Tags: [@ui, @product, @regression]
+2026-12-06 16:12:31.315 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:12:33.856 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:12:33.857 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Add and remove a product directly from the Products page
+2026-12-06 16:12:34.326 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161148.html
+2026-12-06 16:13:11.488 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161311.html
+2026-12-06 16:13:11.788 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Generate authentication token with valid credentials | Tags: [@api, @booking, @smoke]
+2026-12-06 16:13:15.058 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Generate authentication token with valid credentials
+2026-12-06 16:13:15.077 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Retrieve all booking IDs | Tags: [@api, @booking, @smoke]
+2026-12-06 16:13:16.560 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Retrieve all booking IDs
+2026-12-06 16:13:16.575 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Create a new booking and verify it by ID | Tags: [@api, @booking, @smoke]
+2026-12-06 16:13:19.223 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Create a new booking and verify it by ID
+2026-12-06 16:13:19.235 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Add a product to the cart and verify it on the Cart page | Tags: [@ui, @cart, @smoke]
+2026-12-06 16:13:19.237 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:13:22.801 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:13:22.802 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Add a product to the cart and verify it on the Cart page
+2026-12-06 16:13:22.812 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Complete checkout workflow and verify order confirmation | Tags: [@ui, @checkout, @smoke]
+2026-12-06 16:13:22.812 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:13:26.324 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:13:26.325 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Complete checkout workflow and verify order confirmation
+2026-12-06 16:13:26.335 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Successful login with valid standard user credentials | Tags: [@ui, @login, @smoke]
+2026-12-06 16:13:26.336 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:13:28.595 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:13:28.596 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Successful login with valid standard user credentials
+2026-12-06 16:13:28.605 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Verify product catalog displays all available items | Tags: [@ui, @product, @smoke]
+2026-12-06 16:13:28.605 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:13:31.034 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:13:31.035 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Verify product catalog displays all available items
+2026-12-06 16:13:31.496 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161311.html
+2026-12-06 16:16:15.510 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161615.html
+2026-12-06 16:16:35.478 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161615.html
+2026-12-06 16:18:25.256 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161824.html
+2026-12-06 16:18:25.559 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Enable WiFi preference and save WiFi settings name on Android | Tags: [@mobile, @regression]
+2026-12-06 16:18:25.657 [main] ERROR com.hybrid.automation.hooks.Hooks - Scenario FAILED: Enable WiFi preference and save WiFi settings name on Android
+2026-12-06 16:18:26.163 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161824.html
+2026-12-06 16:18:58.771 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Initialized Extent Reports at: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161858.html
+2026-12-06 16:18:59.082 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Generate authentication token with valid credentials | Tags: [@api, @booking, @smoke]
+2026-12-06 16:19:02.292 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Generate authentication token with valid credentials
+2026-12-06 16:19:02.312 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Reject authentication token request with invalid credentials | Tags: [@api, @booking, @regression]
+2026-12-06 16:19:02.971 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Reject authentication token request with invalid credentials
+2026-12-06 16:19:02.983 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Retrieve all booking IDs | Tags: [@api, @booking, @smoke]
+2026-12-06 16:19:04.933 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Retrieve all booking IDs
+2026-12-06 16:19:04.944 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Create a new booking and verify it by ID | Tags: [@api, @booking, @smoke]
+2026-12-06 16:19:07.575 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Create a new booking and verify it by ID
+2026-12-06 16:19:07.585 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Requesting a non-existent booking ID returns 404 | Tags: [@api, @booking, @regression]
+2026-12-06 16:19:08.229 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Requesting a non-existent booking ID returns 404
+2026-12-06 16:19:08.238 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Update an existing booking completely via PUT | Tags: [@api, @booking, @regression]
+2026-12-06 16:19:10.808 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Update an existing booking completely via PUT
+2026-12-06 16:19:10.818 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Partially update an existing booking via PATCH | Tags: [@api, @booking, @regression]
+2026-12-06 16:19:13.400 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Partially update an existing booking via PATCH
+2026-12-06 16:19:13.410 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Delete an existing booking and verify it is no longer retrievable | Tags: [@api, @booking, @regression]
+2026-12-06 16:19:15.961 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Delete an existing booking and verify it is no longer retrievable
+2026-12-06 16:19:15.968 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Reject booking update and deletion without authentication token | Tags: [@api, @booking, @regression]
+2026-12-06 16:19:19.169 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Reject booking update and deletion without authentication token
+2026-12-06 16:19:19.177 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Add a product to the cart and verify it on the Cart page | Tags: [@ui, @cart, @smoke]
+2026-12-06 16:19:19.179 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:22.281 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:22.282 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Add a product to the cart and verify it on the Cart page
+2026-12-06 16:19:22.291 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Remove a product from the Cart page | Tags: [@ui, @cart, @regression]
+2026-12-06 16:19:22.291 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:24.909 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:24.910 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Remove a product from the Cart page
+2026-12-06 16:19:24.916 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Continue shopping from the Cart page returns to Products | Tags: [@ui, @cart, @regression]
+2026-12-06 16:19:24.917 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:27.388 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:27.389 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Continue shopping from the Cart page returns to Products
+2026-12-06 16:19:27.395 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Complete checkout workflow and verify order confirmation | Tags: [@ui, @checkout, @smoke]
+2026-12-06 16:19:27.396 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:30.704 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:30.706 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Complete checkout workflow and verify order confirmation
+2026-12-06 16:19:30.716 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Validation errors when checkout customer information is incomplete | Tags: [@ui, @checkout, @regression]
+2026-12-06 16:19:30.717 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:33.791 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:33.792 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Validation errors when checkout customer information is incomplete
+2026-12-06 16:19:33.799 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Validation errors when checkout customer information is incomplete | Tags: [@ui, @checkout, @regression]
+2026-12-06 16:19:33.799 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:36.823 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:36.824 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Validation errors when checkout customer information is incomplete
+2026-12-06 16:19:36.830 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Validation errors when checkout customer information is incomplete | Tags: [@ui, @checkout, @regression]
+2026-12-06 16:19:36.831 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:39.871 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:39.871 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Validation errors when checkout customer information is incomplete
+2026-12-06 16:19:39.878 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Successful login with valid standard user credentials | Tags: [@ui, @login, @smoke]
+2026-12-06 16:19:39.879 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:42.067 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:42.068 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Successful login with valid standard user credentials
+2026-12-06 16:19:42.074 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:19:42.075 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:44.179 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:44.180 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:19:44.185 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:19:44.186 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:46.235 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:46.236 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:19:46.240 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:19:46.240 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:48.295 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:48.296 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:19:48.300 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Unsuccessful login with invalid or locked credentials | Tags: [@ui, @login, @regression]
+2026-12-06 16:19:48.301 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:50.314 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:50.314 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Unsuccessful login with invalid or locked credentials
+2026-12-06 16:19:50.319 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Verify product catalog displays all available items | Tags: [@ui, @product, @smoke]
+2026-12-06 16:19:50.319 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:52.612 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:52.613 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Verify product catalog displays all available items
+2026-12-06 16:19:52.617 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Sort products by price from low to high | Tags: [@ui, @product, @regression]
+2026-12-06 16:19:52.619 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:54.968 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:54.969 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Sort products by price from low to high
+2026-12-06 16:19:54.975 [main] INFO  com.hybrid.automation.hooks.Hooks - Starting scenario: Add and remove a product directly from the Products page | Tags: [@ui, @product, @regression]
+2026-12-06 16:19:54.975 [main] INFO  com.hybrid.automation.base.DriverFactory - Initializing WebDriver -> browser=chrome, headless=true
+2026-12-06 16:19:57.500 [main] INFO  com.hybrid.automation.base.DriverFactory - WebDriver closed cleanly.
+2026-12-06 16:19:57.501 [main] INFO  com.hybrid.automation.hooks.Hooks - Scenario PASSED: Add and remove a product directly from the Products page
+2026-12-06 16:19:57.964 [main] INFO  com.hybrid.automation.utils.ExtentReportManager - Extent Report generated: C:\Users\aswin\Downloads\Code\bharath wipro\reports\ExtentReport_20261206_161858.html
